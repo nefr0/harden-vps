@@ -24,7 +24,7 @@
     "canarytokens",
     "devsecops"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "bin": {
     "harden-vps": "bin/harden-vps.js"
   },

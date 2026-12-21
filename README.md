@@ -132,4 +132,6 @@ Run `bash test/run.sh` before sending a change. No personal data in examples: us
 
 ## License
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
